@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Projet SIG - Webmapping</title>
+    <link rel="stylesheet" href="mise_en_page_css.css">
+</head>
+
+<body>
+
+<header>
+
+    <div class="top-header">
+        <h1>🌍 TD Projet SIG </h1>
+    </div>
+
+    <!-- MENU -->
+    <nav class="navbar">
+        <ul>
+            <li class="menu1">
+                <h4><a href="#carte1">Logements sociaux</a></h4>
+            </li>
+            <li class="menu1">
+                <h4><a href="#carte2">Logements touchés</a></h4>
+            </li>
+        </ul>
+    </nav>
+
+</header>
+
+<section class="hero">
+    <h1>Projet SIG - Webmapping </h1>
+    <h2>En quoi la pollution sonore participe aux inégalités sociales du Grand Besançon ?</h2>
+</section>
+
+<section class="bloc">
+    <h2>Contexte</h2>
+    <p> Les nuisances sonores dans les grandes villes sont un sujet particulièrement intéressant et qui se trouve être un problème actuel et récurrent pour beaucoup. On entend le terme de pollution sonore ou de nuisance sonore comme une accumulation, un excès de bruit dérangeant, gênant qui dépasse le seuil de tolérance. Cette pollution sonore se mesure en Décibels (dB) avecplusieurs seuils selon le nombre de dB produit. Cela peut avoir des effets  négatifs sur les organes de l’audition avec des dégâts irréversibles, mais aussi sur la psychologie de ceux exposés à ces bruits, comprenant de la fatigue intense, des comportements ou des troubles, principalement lié au manque de sommeil. Pour notre sujet, on se rend vite compte que les nuisances sonores proviennent principalement des axes de transports présents en ville. </p>
+</section>
+
+<!-- ================= CARTE 1 ================= -->
+<section class="bloc carte" id="carte1">
+    <div class="text-carte">
+        
+        <!-- Texte à gauche -->
+        <div class="texte">
+            <h2>Logements sociaux</h2>
+            <p>Cette carte est vraiment explicite concernant ces logements sociaux, d’une part parce qu’on voit bien que la plupart sont regroupés pour former des quartiers remplis de ces logements, d’une autre part que le centre-ville comporte moins de logements sociaux que certains endroits, ce qui peut donc entrer en corrélation avec ce que nous avions dit plus tôt. Mais aussi que les logements sociaux sont bel et bien exposés aux nuisances sonores, comme le montre les points qui se superposent aux différentes couches, il y en a beaucoup qui chevauchent cette couche de l’exposition. </p>
+        </div>
+
+        <!-- Carte à droite -->
+        <div class="carte-container">
+            <iframe src="qgis2web_Besanconbruit1/index.html" class="mapframe"></iframe>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= CARTE 2 ================= -->
+<section class="bloc carte" id="carte2">
+    <div class="text-carte">
+        
+        <!-- Carte à gauche -->
+        <div class="carte-container">
+            <iframe src="qgis2web_2026_05_04-00_21_30_974749/index.html" class="mapframe"></iframe>
+        </div>
+
+        <!-- Texte à droite -->
+        <div class="texte">
+            <h2>Logements touchés</h2>
+            <p>On distingue la couche qui recouvre les logements plus ou moins exposés en bleu et évidemment les logements sociaux avec les points marrons. Un grand parc social se distingue à Planoise et on voit clairement qu’une partie toutefois non négligeable est exposé à hauteur de plus de 70 dB en journée ce qui est invivable et inacceptable. On peut voir ici la comparaison avec l’exposition aux bruit la nuit. On voit clairement certains logements sociaux exposés à hauteur de plus de 60 dB en pleine nuit, comme si quelqu’un parlait constament et tenait une conversation à côté de vous pendant votre sommeil. On comprend donc bien qu’il y a un problème au niveau de cette répartition. La journée certes c’est très désagréable et cela empêche de travailler ou de se concentrer, mais la nuit, cela peut aller jusqu’à priver de sommeil et de repos, ce qui est inadmissible aujourd’hui. Derrière cela il y a un véritable enjeu de bien être, de qualité de vie et un besoin cruel de protection de l’habitant.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= Conclusion ================= -->
+<section class="bloc carte">
+    <h2><em>Conclusion</em> </h2>
+    <h4> En clair ce projet a permis de démontrer que la pollution sonore participe aux inégalités sociales dans Besançon et potentiellement dans les autres villes, et que des solutions peuvent être trouvées avec des compromis entre logements sociaux et calme grâce aux avantages topographiques et les aménagements urbains. </h4>
+</section>
+
+<footer>
+    <p>© 2026 – Widmer Mathis </p>
+</footer>
+
+</body>
+</html>
+
+
+
+
+
+
